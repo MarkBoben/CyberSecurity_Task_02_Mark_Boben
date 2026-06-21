@@ -1,0 +1,32 @@
+PART E: SECURITY RECOMMENDATIONS
+=====================================================
+
+1. Enable Multi-Factor Authentication (MFA)
+Why it matters: Adds an extra layer of protection beyond just a password, significantly reducing the risk of account takeover even if credentials are stolen.
+
+2. Apply Regular System Updates and Patch Management
+Why it matters: Closes known security vulnerabilities before attackers can exploit them, as demonstrated by the WannaCry attack.
+
+3. Enforce Strong Password Policies
+Why it matters: Reduces the success rate of brute-force and credential-stuffing attacks by requiring complex, unique passwords.
+
+4. Conduct Employee and Student Security Awareness Training
+Why it matters: Human error is one of the most common causes of security breaches; training reduces susceptibility to phishing and social engineering.
+
+5. Maintain Regular Data Backups
+Why it matters: Ensures data can be recovered quickly after a ransomware attack or data loss event without having to pay a ransom.
+
+6. Implement Network Segmentation
+Why it matters: Limits how far an attacker or malware can spread if one part of the network is compromised.
+
+7. Deploy Firewalls and Intrusion Detection/Prevention Systems
+Why it matters: Monitors network traffic and blocks malicious activity before it reaches critical systems.
+
+8. Apply Role-Based Access Control (Least Privilege)
+Why it matters: Limits the exposure of sensitive data by ensuring users only have access to what they need for their role.
+
+9. Use Endpoint Protection (Antivirus/EDR) Software
+Why it matters: Detects and stops malware before it can cause significant damage to devices and data.
+
+10. Develop and Maintain an Incident Response Plan
+Why it matters: Ensures the organization can respond quickly and in an organized manner to minimize damage during a security incident.

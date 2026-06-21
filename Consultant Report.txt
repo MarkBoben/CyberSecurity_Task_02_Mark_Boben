@@ -1,0 +1,30 @@
+PART F: MINI SECURITY CONSULTANT ACTIVITY — ONE-PAGE REPORT
+=====================================================
+
+CYBERSECURITY POSTURE IMPROVEMENT REPORT
+
+Prepared for: College Administration
+Prepared by: Security Analyst (Internship Task)
+
+Introduction:
+This report outlines the top cybersecurity risks currently facing the college and provides actionable recommendations to strengthen the institution's overall security posture.
+
+TOP 5 RISKS
+1. Data breach of student and examination records
+2. Ransomware or malware infection due to unpatched systems
+3. Phishing attacks targeting staff and students
+4. Weak password practices across user accounts
+5. Insider threats from accidental or intentional misuse of access
+
+TOP 5 RECOMMENDATIONS
+1. Implement Multi-Factor Authentication across all critical accounts and systems
+2. Establish a routine patch management and vulnerability scanning schedule
+3. Conduct mandatory security awareness training each semester for staff and students
+4. Enforce strong password policies supported by a password manager
+5. Maintain regular, tested, and securely stored data backups
+
+EXPECTED BENEFITS
+Implementing these recommendations is expected to reduce the likelihood of successful cyberattacks, enable faster recovery during security incidents, protect the confidentiality and integrity of student and institutional data, improve compliance with data protection standards, and strengthen trust among students, parents, faculty, and staff.
+
+Conclusion:
+A proactive, layered approach to cybersecurity — combining technical controls with user awareness — will significantly improve the college's resilience against modern cyber threats.

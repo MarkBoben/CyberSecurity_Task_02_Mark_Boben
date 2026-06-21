@@ -1,0 +1,27 @@
+PART D: THREAT IDENTIFICATION
+=====================================================
+
+1. INSIDER THREAT
+Description: A security risk that originates from within the organization, such as employees, students, or staff who intentionally or accidentally misuse their access to systems and data.
+Possible Impact: Data leakage, sabotage of systems, financial loss, and reputational damage.
+Prevention Methods: Enforce the principle of least privilege, monitor user activity, conduct background checks, and implement clear offboarding procedures when staff or students leave.
+
+2. MALWARE
+Description: Malicious software such as viruses, worms, trojans, and ransomware designed to damage, disrupt, or gain unauthorized access to systems.
+Possible Impact: Data loss, system downtime, financial loss, and compromised confidentiality.
+Prevention Methods: Use updated antivirus/endpoint protection software, apply regular patches, filter malicious email attachments, and train users to avoid suspicious downloads.
+
+3. PHISHING
+Description: A social engineering technique where attackers send deceptive emails or messages to trick users into revealing credentials or installing malware.
+Possible Impact: Credential theft, unauthorized account access, financial fraud, and malware infections.
+Prevention Methods: Conduct regular security awareness training, use email filtering tools, enable multi-factor authentication, and run simulated phishing tests.
+
+4. WEAK PASSWORDS
+Description: The use of simple, predictable, or reused passwords across multiple accounts, making them easy for attackers to guess or crack.
+Possible Impact: Unauthorized account access, data breaches, and account takeover.
+Prevention Methods: Enforce strong password policies, require multi-factor authentication, encourage use of password managers, and require periodic password changes.
+
+5. UNPATCHED SYSTEMS
+Description: Systems and software that are running outdated versions with known security vulnerabilities that have not been fixed.
+Possible Impact: Exploitation by attackers, as seen in the WannaCry case study, leading to malware infection and system compromise.
+Prevention Methods: Establish a regular patch management schedule, perform periodic vulnerability scans, and enable automatic updates where possible.

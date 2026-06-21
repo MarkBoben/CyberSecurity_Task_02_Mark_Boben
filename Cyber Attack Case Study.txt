@@ -1,0 +1,14 @@
+PART B: REAL-WORLD CASE STUDY — WANNACRY RANSOMWARE
+=====================================================
+
+What Happened:
+In May 2017, the WannaCry ransomware attack spread rapidly across the world, infecting more than 200,000 computers in over 150 countries within just a few days. The malware exploited a vulnerability in older versions of the Windows SMB (Server Message Block) protocol, known as EternalBlue, which had originally been developed as a hacking tool by the NSA and was leaked publicly by a group called the Shadow Brokers. Once a system was infected, WannaCry encrypted the user's files and displayed a ransom note demanding payment in Bitcoin in exchange for the decryption key.
+
+Which Part of the CIA Triad Was Affected:
+The primary impact was on Availability, since encrypted files and locked systems became completely inaccessible to legitimate users. There was also a secondary impact on Integrity, because files were altered (encrypted) without the owner's authorization.
+
+What Was the Impact:
+The attack caused major disruption to organizations worldwide. The UK's National Health Service (NHS) was severely affected, leading to the cancellation of thousands of patient appointments and surgeries. Other major organizations affected included FedEx, Renault, and Telefonica. Global financial losses from the attack are estimated to be in the hundreds of millions to billions of dollars when accounting for downtime, recovery costs, and lost productivity.
+
+How It Could Have Been Prevented:
+Microsoft had actually released a security patch (MS17-010) for the SMB vulnerability about two months before the attack. Many of the affected organizations had not applied this patch in time. The attack could have been prevented or significantly reduced through timely patch management, disabling the outdated SMBv1 protocol, network segmentation to limit malware spread, maintaining regular offline backups, and using updated endpoint protection software.

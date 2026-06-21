@@ -1,0 +1,19 @@
+PART C: RISK ASSESSMENT ACTIVITY — COLLEGE SECURITY ANALYST
+=====================================================
+
+Scenario: As a Security Analyst for a college, the following ten critical assets have been identified along with their associated risks.
+
+RISK ASSESSMENT TABLE
+
+| Asset                      | Threat                    | Impact | Risk Level |
+| -------------------------- | ------------------------- | ------ | ---------- |
+| Student Records            | Data Breach               | High   | High       |
+| Examination Data           | Unauthorized Modification | High   | High       |
+| College Website            | DDoS Attack               | Medium | Medium     |
+| Faculty Information        | Insider Threat            | High   | High       |
+| Network Infrastructure     | Malware Infection         | High   | High       |
+| Email System               | Phishing Attack           | High   | High       |
+| Learning Management System | Ransomware                | High   | High       |
+| Financial Records          | Unauthorized Access       | High   | High       |
+| Computer Labs              | Virus Infection           | Medium | Medium     |
+| Wi-Fi Network              | Unauthorized Access       | Medium | Medium     |

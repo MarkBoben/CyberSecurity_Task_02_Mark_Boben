@@ -1,0 +1,48 @@
+PART A: UNDERSTANDING THE CIA TRIAD
+=====================================================
+
+1. CONFIDENTIALITY
+
+Definition:
+Confidentiality means ensuring that information is accessible only to people who are authorized to view it. It involves protecting data from unauthorized access, disclosure, or exposure.
+
+Why It Is Important:
+Confidentiality protects sensitive information such as personal data, financial records, and academic records from falling into the wrong hands. A loss of confidentiality can lead to identity theft, financial fraud, legal penalties, and loss of trust.
+
+Real-World Example:
+A college encrypts its student database and restricts access so that only authorized administrative staff can view personal details and grades, preventing unauthorized students or outsiders from viewing private records.
+
+
+2. INTEGRITY
+
+Definition:
+Integrity means ensuring that data is accurate, complete, and has not been altered or tampered with by unauthorized parties. It guarantees that information remains trustworthy throughout its lifecycle.
+
+Why It Is Important:
+If data integrity is compromised, decisions made using that data could be wrong, fraudulent activity could go undetected, and trust in the system would be lost. This is especially critical for records like grades, financial transactions, and medical data.
+
+Real-World Example:
+A college uses checksums and access logs on its examination results system so that any unauthorized change to a student's marks can be detected and traced back to the source.
+
+
+3. AVAILABILITY
+
+Definition:
+Availability means ensuring that systems, applications, and data are accessible to authorized users whenever they are needed, without unnecessary downtime or disruption.
+
+Why It Is Important:
+If systems are unavailable, normal operations come to a halt. For a college, this could mean students cannot access results or apply for admissions, causing frustration, financial loss, and reputational damage.
+
+Real-World Example:
+A college maintains backup servers and a disaster recovery plan so that its admission portal remains accessible even during high traffic periods or in the event of a server failure.
+
+
+COMPARISON TABLE: CIA TRIAD
+
+Aspect              | Confidentiality                | Integrity                          | Availability
+--------------------|---------------------------------|-------------------------------------|--------------------------------
+Focus               | Preventing unauthorized access | Preventing unauthorized changes    | Ensuring uninterrupted access
+Main Goal           | Privacy of data                | Accuracy and trustworthiness       | Reliability of systems
+Common Threats      | Data breaches, eavesdropping   | Data tampering, malware injection  | DDoS attacks, hardware failure
+Protection Methods  | Encryption, access control,    | Hashing, digital signatures,       | Backups, redundancy, failover
+                     | authentication                 | version control, audit logs        | systems, load balancing
