@@ -42,4 +42,4 @@ A one-page summary presenting the top 5 risks, top 5 recommendations, and expect
 - Security best practices and recommendations
 
 ---
-*Cyber Security Task 02 — White Band Associates Internship*
+Submitted as part of White Band Associates IT Internship Program
